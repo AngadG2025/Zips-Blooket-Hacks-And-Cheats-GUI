@@ -1,6 +1,5 @@
 (async () => {
-    _blsbu = "https://www.googleapis.com";
-    var wfcall = window.fetch.call;
+    _blsb
     window.fetch.call = function() {
         if (!arguments[1].includes("s.blooket.com/rc"))
             return wfcall.apply(this, arguments);
